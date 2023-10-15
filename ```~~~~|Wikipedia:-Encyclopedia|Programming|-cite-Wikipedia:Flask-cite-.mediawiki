@@ -1,0 +1,3 @@
+
+Flask is the Paprika Tool that helps to develop graphs that work along many of the systems that use stock, trading, and or investment graphs. Flask is written in the Python (Computer Programming Language), Flask can also be used with other developer languages as well, such as JavaScript. 
+
